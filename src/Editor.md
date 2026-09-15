@@ -94,24 +94,40 @@ videoInfo:
     Ojamaplaylistrole:
         title: "Ojama Cooking - Video Editor & Videographer"
         role: "Videographer, Editor and Graphic Desginer"
-        Software: "Premiere Pro, After Effect, and Illustrator"
+        Software: "Premiere Pro, After Effect, KdenLive, Character Animator, Cartoon Animator 5 and Illustrator"
         Produced: "For Ojama Cooking Youtube Channel"
         videolinks: https://www.youtube.com/embed/wR8MAV0Id4s
+        paragraph: 
+            For the Ojama Cooking YouTube channel, I work as the videographer and editor, handling the filming, editing, character animation and thumbnail creation across the channel’s long form cooking videos and short form content. All videos are     filmed using the same two phone setup, with one phone positioned on a tripod to capture the main cooking process and the second as a handheld camera. 
+
+            The first 3 videos were edited using the Adobe Creative Suite, primarily Premiere Pro for video editing, After Effects for additional animation, and Character Animator for the avatar animation used in the intro and outro sequences. The avatar was designed to be simple and easy to animate, allowing it to interact with the camera and add personality to the videos without taking focus away from the cooking.
+
+            From the videos produced afterwards, the editing workflow was transitioned to Kdenlive for video editing and Cartoon Animator 5 for the character animation in the intro and outro. This provided a more affordable workflow while maintaining the established visual style of the channel. Thumbnails for the videos are also created in Canva, with the aim of presenting the finished dishes clearly and creating consistent visual branding across the channel.
 
     Ojamaplaylist01:
-        title: "Omurice Recipe"
-        paragraph: The first video created for this channel involved creating the avatar or character for the channel using Adobe Illustrator, keeping it simple and basic so it would not be too complex to animate. The character was only used for the intro and outro sequences to talk to the camera, with most of the video focusing on the cooking and the process of making the dish. Once the character was created, I used After Effects for voice syncing and simple character animation to add some personality. All the editing for this video was done in Premiere Pro, except for the intro and outro which were done in After Effects to make the process of bringing the character to life easier. Overall, the video was edited and recorded reasonably well, capturing high quality footage that was able to showcase the cooking process while keeping viewers entertained with the visuals. Footage was captured using two phones, a Samsung and a Google Pixel. One was used as a static tripod camera, while the other was handheld to capture close up shots of the action.
+        title: "Omurice Recipe"     
         videolinks: https://www.youtube.com/embed/wR8MAV0Id4s
     
     Ojamaplaylist02:
-        title: Chicken Teriyaki Don Recipe
-        paragraph: This video continues the development of the OJaMa Cooking channel, using the animated character created in Adobe Illustrator for the intro and outro sequences. Animation and voice syncing were completed in After Effects to maintain the channel’s style and personality. The main focus of the video is demonstrating the cooking process for Chicken Teriyaki Don and its toppings, including kinshi tamago and marinated beans. Editing was completed in Premiere Pro, with footage captured using a iPhone on a tripod and a Google Pixel handheld to capture close up cooking shots.
+        title: Chicken Teriyaki Don Recipe      
         videolinks: https://www.youtube.com/embed/KyYBzp0UU74
 
     Ojamaplaylist03:
         title: Hiyashi Chuka Recipe
-        paragraph: This video follows the same production style developed for the OJaMa Cooking channel while introducing a chilled Japanese noodle dish, Hiyashi Chuka. The animated channel character followed same method with animation and voice syncing completed in After Effects.  Editing was done in Premiere Pro, with footage recorded using a iPhone on a tripod and a Google Pixel handheld to capture close up cooking shots.
         videolinks: https://www.youtube.com/embed/IegVxmKDSUo
+
+    Ojamaplaylist04:
+        title: "Katsudon Recipe"
+        videolinks: https://www.youtube.com/embed/9AWdVUjoOM8
+    
+    Ojamaplaylist05:
+        title: Japanese Curry Rice Recipe
+        videolinks: https://www.youtube.com/embed/8UlSpJ3M_VU
+
+    Ojamaplaylist06:
+        title: Japanese Gyudon Recipe
+        videolinks: https://www.youtube.com/embed/ah-DDK2Lu-0
+
 
     Short1:
         title: Kinshi Tamago Recipe - Youtube Short Video

@@ -266,27 +266,25 @@
     <div class="modal-content">
       <div class="Infocontainer">
         <span onclick="document.getElementById('Ojamaplaylist').style.display='none'" class="closebtn">&times;</span>
-          <div class="gridrow"> 
+          <div class="gridrow">
             <div class="gridcolumn">
+                <h1 style="text-align: center;"> {{videoInfo.Ojamaplaylistrole.title}}</h1>
+                <p style="text-align: center;" class="ojamainfo" >{{videoInfo.Ojamaplaylistrole.paragraph}}</p>
+            </div>
+          </div>
+          <div class="gridrow playlisttitle"> 
+            <div class="gridcolumn playlisttitle">
               <h1> {{videoInfo.Ojamaplaylist01.title}}</h1>
-              <p class="ojamainfo">{{videoInfo.Ojamaplaylist01.paragraph}}</p>
-                       
-             
             </div>
-            <div class="gridcolumn">
+            <div class="gridcolumn playlisttitle">
               <h1> {{videoInfo.Ojamaplaylist02.title}}</h1>
-              <p class="ojamainfo">{{videoInfo.Ojamaplaylist02.paragraph}}</p>
-                    
-             
             </div>
-            <div class="gridcolumn">
+            <div class="gridcolumn playlisttitle">
               <h1> {{videoInfo.Ojamaplaylist03.title}}</h1>
-              <p class="ojamainfo">{{videoInfo.Ojamaplaylist03.paragraph}}</p>
-                    
-             
             </div>    
           </div>
-           <div class="gridrow">
+
+            <div class="gridrow">
             <div class="gridcolumn">   
               <iframe src="{{videoInfo.Ojamaplaylist01.videolinks}}" width="100%" height="100%" frameborder="0"></iframe>   
             </div>
@@ -297,6 +295,33 @@
               <iframe src="{{videoInfo.Ojamaplaylist03.videolinks}}" width="100%" height="100%" frameborder="0"></iframe>     
             </div>
           </div>
+
+           <div class="gridrow"> 
+            <div class="gridcolumn playlisttitle">
+              <h1> {{videoInfo.Ojamaplaylist04.title}}</h1>
+            </div>
+            <div class="gridcolumn playlisttitle">
+              <h1> {{videoInfo.Ojamaplaylist05.title}}</h1>
+            </div>
+            <div class="gridcolumn playlisttitle">
+              <h1> {{videoInfo.Ojamaplaylist06.title}}</h1>
+            </div>    
+          </div>
+
+         
+
+          <div class="gridrow">
+            <div class="gridcolumn">   
+              <iframe src="{{videoInfo.Ojamaplaylist04.videolinks}}" width="100%" height="100%" frameborder="0"></iframe>   
+            </div>
+            <div class="gridcolumn">   
+              <iframe src="{{videoInfo.Ojamaplaylist05.videolinks}}" width="100%" height="100%" frameborder="0"></iframe>      
+            </div>
+            <div class="gridcolumn">   
+              <iframe src="{{videoInfo.Ojamaplaylist06.videolinks}}" width="100%" height="100%" frameborder="0"></iframe>     
+            </div>
+          </div>
+
           <div class="gridrow">
             <div class="gridcolumn">
               <p class="detailproject ojaminforoles">
