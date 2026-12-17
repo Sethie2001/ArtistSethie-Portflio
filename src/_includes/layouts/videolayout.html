@@ -91,35 +91,43 @@ layout: base
   </div>
 </div>
 <h2 class="headdingtext">Short-Form Content</h2>
-<p style="text-align: center;">Showcasing my craft for editing and filming Short-form content</p>
-<div class="gridrow">
-  <div class="gridcolumn shortform">
-      <h2> {{videoInfo.Short1.title}}</h2>
-      <p>{{videoInfo.Short1.paragraph}}</p>
-   </div>
-  <div class="gridcolumn shortform">
-      <h2> {{videoInfo.Short2.title}}</h2>
-      <p>{{videoInfo.Short2.paragraph}}</p>           
-  </div>
-</div>
 
-<div class="gridrow">
-  <div class="gridcolumn shortform">    
-      <iframe  src="{{videoInfo.Short1.videolinks}}"></iframe>
-      <p class="detailproject">
-        <b>Roles:</b> {{videoInfo.Short1.role}} <br/>
-        <b>Software:</b> {{videoInfo.Short1.Software}} <br/>
-        <b>Produced for Ojama Cooking Youtube Channel</b>
-      </p>
-              
+ <div class="shortsection1">
+  <p style="text-align: center;">Showcasing my craft for editing and filming Short-form content</p>
+  <div class="shortrow">
+            <div class="shortformcolum shortform">   
+              <iframe src="{{videoInfo.Short1.videolinks}}"  height="100%" frameborder="0"></iframe>   
+            </div>
+            <div class="shortformcolum shortform">   
+              <iframe src="{{videoInfo.Short2.videolinks}}"  height="100%" frameborder="0"></iframe>      
+            </div>
+            <div class="shortformcolum shortform">   
+              <iframe src="{{videoInfo.Short3.videolinks}}"  height="100%" frameborder="0"></iframe>     
+            </div>
   </div>
-  <div class="gridcolumn shortform">
-      <iframe  src="{{videoInfo.Short2.videolinks}}"></iframe>
-      <p class="detailproject">
-        <b>Roles:</b> {{videoInfo.Short2.role}} <br/>
-        <b>Software:</b> {{videoInfo.Short2.Software}} <br/>
-        <b>Produced for Ojama Cooking Youtube Channel</b>
-      </p>
-              
+  <div class="shortrow">
+             <div class="shortformcolum shortform">   
+              <iframe src="{{videoInfo.Short4.videolinks}}"  height="100%" frameborder="0"></iframe>   
+            </div>
+            <div class="shortformcolum shortform">   
+              <iframe src="{{videoInfo.Short5.videolinks}}"  height="100%" frameborder="0"></iframe>      
+            </div>
+            <div class="shortformcolum shortform">   
+              <iframe src="{{videoInfo.Short6.videolinks}}"  height="100%" frameborder="0"></iframe>     
+            </div>
+   </div>
+  </div> 
+  <div class="shortsection2">
+    <div class="shortrow">
+      <div class="shortformcolum shortform elementshort">   
+          <video  src="{{videoInfo.Short7.videolinks}}"   frameborder="0" muted autoplay loop></iframe>   
+      </div>
+        <div class="shortformcolum shortform elementshort">   
+          <video  src="{{videoInfo.Short8.videolinks}}"   frameborder="0" muted autoplay loop></iframe>      
+        </div>
+    </div>
   </div>
-</div>
+
+
+
+
